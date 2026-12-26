@@ -29,7 +29,7 @@ services:
     container_name: cairn-dispatcher
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
-      - ./dispatch.yaml:/cairn/dispatch.yaml
+      - ../files/dispatch.yaml:/cairn/dispatch.yaml
     depends_on:
       cairn-server:
         condition: service_healthy
